@@ -1,29 +1,26 @@
 # Nikhitha
 
-**MCA Student | Aspiring Software Developer | Python, C & HTML**
+**MCA student | Aspiring software developer**
 
-I am an MCA student building a strong foundation in programming, data structures, and web development. I enjoy turning concepts into practical projects and improving my code through consistent practice.
+I am building a strong foundation in programming, data structures, and web development through coursework and practical projects. I enjoy learning by solving problems and turning concepts into working programs.
 
-## Focus areas
+## Technical interests
 
-- Python and C programming
-- Data structures and problem solving
-- Web fundamentals with HTML
-- File handling and CSV processing
+- **Languages:** Python, C
+- **Web:** HTML
+- **Topics:** Data structures, programming fundamentals, file handling, and CSV processing
 
 ## Selected coursework
 
-- [Python Programming](https://github.com/Nikhithasdev/pythonProgramming) — Python laboratory exercises covering core programming concepts, modules, file handling, and CSV processing
-- [Advance Data Structure](https://github.com/Nikhithasdev/Advance-Data-Structure) — Coursework and practice in data structures using C
-- [Web Programming Lab](https://github.com/Nikhithasdev/Web_programming_lab) — Web programming laboratory exercises using HTML
+- [Python Programming Laboratory](https://github.com/Nikhithasdev/pythonProgramming) — Python exercises organized across five course cycles
+- [Advanced Data Structures](https://github.com/Nikhithasdev/Advance-Data-Structure) — C implementations of data structures and algorithms
+- [Web Programming Lab](https://github.com/Nikhithasdev/Web_programming_lab) — practical exercises in HTML, CSS, JavaScript, PHP, and MySQL
 
 ## Current focus
 
-Strengthening my Python and C fundamentals, practicing data structures, and building web development skills through coursework and hands-on projects.
+Strengthening my Python and C skills, practicing data structures, and developing a broader understanding of web technologies.
 
-## Connect
+## Contact
 
 - [GitHub repositories](https://github.com/Nikhithasdev?tab=repositories)
-- Email: [nikki.s.dev@gmail.com](mailto:nikki.s.dev@gmail.com)
-
-I welcome opportunities to learn, collaborate, and contribute to meaningful software projects.
+- [Email](mailto:nikki.s.dev@gmail.com)
