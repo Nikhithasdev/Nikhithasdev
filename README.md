@@ -10,6 +10,10 @@ I am building a strong foundation in programming, data structures, and web devel
 - **Web:** HTML
 - **Topics:** Data structures, programming fundamentals, file handling, and CSV processing
 
+## Additional training
+
+Completed a six-month computer applications course covering Microsoft Excel, Word, and PowerPoint.
+
 ## Selected coursework
 
 - [Python Programming Laboratory](https://github.com/Nikhithasdev/pythonProgramming) — Python exercises organized across five course cycles
