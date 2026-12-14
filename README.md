@@ -7,7 +7,7 @@ I am building a strong foundation in programming, data structures, and web devel
 ## Technical interests
 
 - **Languages:** Python, C
-- **Web:** HTML
+- **Web:** HTML, CSS, Javascript, PHP and MySQL
 - **Topics:** Data structures, programming fundamentals, file handling, and CSV processing
 
 ## Additional training
